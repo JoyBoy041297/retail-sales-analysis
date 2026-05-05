@@ -1,0 +1,7 @@
+1. The West region generates the highest total sales, making it the strongest revenue-driving market.
+
+2. The Technology category contributes the highest revenue, indicating strong customer demand in this segment.
+
+3. The Office Supplies category generates the lowest sales, highlighting a need for strategic improvements in pricing, promotion, or positioning.
+
+4. High-value orders (Sales > 1000) contribute significantly to overall revenue, indicating that a smaller segment of transactions drives a large portion of business income.
